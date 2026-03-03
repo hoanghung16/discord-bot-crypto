@@ -1,0 +1,9 @@
+# Bỏ qua môi trường ảo (vì nó rất nặng và máy nào cũng tự tạo được)
+venv/
+
+# BỐ QUÀ THÔNG TIN BẢO MẬT (Cực kỳ quan trọng!)
+.env
+
+# Các file rác của Python
+__pycache__/
+*.pyc
